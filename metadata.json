@@ -1,0 +1,8 @@
+{
+  "name": "Remix DebtNote",
+  "description": "Aplikasi pencatatan dan penagihan utang-piutang sementara tanpa akun dengan ekspor PDF profesional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
